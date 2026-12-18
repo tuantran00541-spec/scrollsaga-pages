@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>ScrollSaga Recap — Authorization</title></head>
+<body><h1>Authorization received</h1>
+<p>Copy the code below and send it to your assistant to finish connecting TikTok.</p>
+<pre id="code" style="font-size:18px;background:#eee;padding:12px"></pre>
+<script>
+const p = new URLSearchParams(location.search);
+document.getElementById('code').textContent = p.get('code') || ('No code found. Full URL: ' + location.href);
+</script></body></html>
